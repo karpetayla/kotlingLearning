@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="$PROJECT_DIR$/busquedaenLista" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/ejerciciost1" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/gestionNombres" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/inicio" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/listaPares" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/temperaturas" vcs="Git" />
+  </component>
+</project>
